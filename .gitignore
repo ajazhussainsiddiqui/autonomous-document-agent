@@ -1,0 +1,13 @@
+
+*.docx
+
+
+__pycache__/
+.vscode/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
